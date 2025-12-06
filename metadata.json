@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Career Copilot",
+  "description": "AI-native career acceleration platform featuring resume building, live interview coaching, and career strategy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
